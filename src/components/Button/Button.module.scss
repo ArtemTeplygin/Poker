@@ -1,0 +1,17 @@
+.startBtn {
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 24px;
+  padding: 10px 40px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  min-width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.startBtn:disabled {
+  opacity: 0.8;
+}
